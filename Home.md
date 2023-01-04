@@ -1,6 +1,6 @@
 # Commands used for hosting this webapp in azure
 
-Source : [Episode 4](https://www.youtube.com/watch?v=anef67apIEA&t=2340s)
+
 
 - Repos
    - `git clone https://github.com/ulysesrico33/az-204-exam-webapp.git`
