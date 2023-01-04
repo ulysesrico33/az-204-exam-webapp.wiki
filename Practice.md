@@ -9,6 +9,7 @@
 ## Deploy a webapp
 ### Create a directory
 - `mkdir dir1`
+- Go to dir1 and `git clone https://github.com/ulysesrico33/az-204-exam-webapp.git`
 
 # Links
 - [Episode 4](https://www.youtube.com/watch?v=anef67apIEA&t=2340s)
