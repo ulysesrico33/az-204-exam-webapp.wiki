@@ -11,3 +11,4 @@
 - `mkdir dir1`
 
 # Links
+- [Episode 4](https://www.youtube.com/watch?v=anef67apIEA&t=2340s)
