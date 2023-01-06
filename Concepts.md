@@ -1,0 +1,1 @@
+* App service is a Web app
