@@ -1,6 +1,6 @@
 # Concepts
 
-* App service is a web app
+- [Concepts](https://github.com/ulysesrico33/az-204-exam-webapp/wiki/Concepts)
 
 # Practice
 
