@@ -13,5 +13,9 @@
 - Go to az-204-exam-webapp folder
 - `az webapp up --name webappaz204-1 --location centralus --resource-group rsgpaz204 --plan appsvcplanaz204 --html`
 
+## Delete a resource group
+
+- `az group delete --name rsgpaz204`
+
 # Links
 - [Episode 4](https://www.youtube.com/watch?v=anef67apIEA&t=2340s)
